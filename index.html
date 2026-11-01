@@ -1,0 +1,148 @@
+<!-- For open that webSait must write command { python -m http.server 8000 } and open his in { http://localhost:8000 } -->
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <title>Clicker V2</title>
+        <link id="Theme" rel="stylesheet" href="lightTheme.css">
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <div class="Game-Block">
+            <!-- Window Game -->
+            <div class="Container-For-Click">
+                <h1 class="Count-Coin">0<span> Coin</span></h1>
+                <h2 class="Count-Auto-Coin">0<span> coin/sec</span></h2>
+            </div>
+            <div class="Shop">
+                <header class="Container-Header">
+                    <h1 class="Header-Text">Shop</h1>
+                    <button class="Settings">Settings</button>
+                </header>
+                <div class="Upgrades-Place">
+                    <div class="Upgrades">
+                        <div class="Upgrade">
+                            <img src="" class="Image" alt="Upgrade image"> <!-- Image -->
+                            <div class="Title-Block">
+                                <div class="Title">Starter Pack</div>
+                                <div class="description">Adds +2 coin per click</div> 
+                            </div>
+                            <div class="Price-Container">
+                                <div class="Price">15<span> C</span></div>
+                                <div class="Counter-Upgrade">Lvl 0</div>
+                            </div>
+                            <button class="Buy-Button">Buy</button>
+                        </div>
+                        <div class="Upgrade">
+                            <img src="" class="Image" alt="Upgrade image"> <!-- Image -->
+                            <div class="Title-Block">
+                                <div class="Title">Automantion as work</div>
+                                <div class="description">1 coin in seccond</div> 
+                            </div>
+                            <div class="Price-Container">
+                                <div class="Price">51<span> C</span></div>
+                                <div class="Counter-Upgrade">Lvl 0</div>
+                            </div>
+                            <button class="Buy-Button">Buy</button>
+                        </div>
+                        <div class="Upgrade">
+                            <img src="" class="Image" alt="Upgrade image"> <!-- Image -->
+                            <div class="Title-Block">
+                                <div class="Title">Go in gym</div>
+                                <div class="description">Adds +7 coin per click</div> 
+                            </div>
+                            <div class="Price-Container">
+                                <div class="Price">238<span> C</span></div>
+                                <div class="Counter-Upgrade">Lvl 0</div>
+                            </div>
+                            <button class="Buy-Button">Buy</button>
+                        </div>
+                        <div class="Upgrade">
+                            <img src="" class="Image" alt="Upgrade image"> <!-- Image -->
+                            <div class="Title-Block">
+                                <div class="Title">You connect AI??</div>
+                                <div class="description">6 coin in seccond</div> 
+                            </div>
+                            <div class="Price-Container">
+                                <div class="Price">383<span> C</span></div>
+                                <div class="Counter-Upgrade">Lvl 0</div>
+                            </div>
+                            <button class="Buy-Button">Buy</button>
+                        </div>
+                        <div class="Upgrade">
+                            <img src="" class="Image" alt="Upgrade image"> <!-- Image -->
+                            <div class="Title-Block">
+                                <div class="Title">Wow you are realy cool !</div>
+                                <div class="description">Adds +21 coin per click</div> 
+                            </div>
+                            <div class="Price-Container">
+                                <div class="Price">1027<span> C</span></div>
+                                <div class="Counter-Upgrade">Lvl 0</div>
+                            </div>
+                            <button class="Buy-Button">Buy</button>
+                        </div>
+                        <div class="Upgrade">
+                            <img src="" class="Image" alt="Upgrade image"> <!-- Image -->
+                            <div class="Title-Block">
+                                <div class="Title">Hey can I join to team?</div>
+                                <div class="description">14 coin in seccond</div> 
+                            </div>
+                            <div class="Price-Container">
+                                <div class="Price">2791<span> C</span></div>
+                                <div class="Counter-Upgrade">Lvl 0</div>
+                            </div>
+                            <button class="Buy-Button">Buy</button>
+                        </div>
+                        <div class="Upgrade">
+                            <img src="" class="Image" alt="Upgrade image"> <!-- Image -->
+                            <div class="Title-Block">
+                                <div class="Title">Don't punch your mouse</div>
+                                <div class="description">Adds +31 coin per click</div> 
+                            </div>
+                            <div class="Price-Container">
+                                <div class="Price">5262<span> C</span></div>
+                                <div class="Counter-Upgrade">Lvl 0</div>
+                            </div>
+                            <button class="Buy-Button">Buy</button>
+                        </div>
+                        <div class="Upgrade">
+                            <img src="" class="Image" alt="Upgrade image"> <!-- Image -->
+                            <div class="Title-Block">
+                                <div class="Title">Fastest fingeres in city</div>
+                                <div class="description">19 coin in seccond</div> 
+                            </div>
+                            <div class="Price-Container">
+                                <div class="Price">7105<span> C</span></div>
+                                <div class="Counter-Upgrade">Lvl 0</div>
+                            </div>
+                            <button class="Buy-Button">Buy</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Settings Window -->
+            <div hidden class="Settings-Block">
+                <header class="Header-Settings">
+                    <h1 class="Header-Settings-Text">Settings</h1>
+                    <button class="Close-Button">×</button>
+                </header>
+                <div class="Container-Settings">
+                    <div class="Pole">
+                        <h1 class="Title-Settings">Switch Theme</h1>
+                        <div class="Container-Status">
+                            <h2 class="Watch-Status">Status:<span class="Status-Text">Light</span> </h2>
+                            <button class="Changing-Status">Change</button>
+                        </div>
+                    </div>
+                    <div class="Pole">
+                        <h1 class="Title-Settings">Saved Data</h1>
+                        <div class="Container-Status">
+                            <button class="Changing-Status">Save</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script type="module" src="script.js"></script>
+    </body>
+</html>

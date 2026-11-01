@@ -1,0 +1,315 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+}
+html, body {
+    width: 100%;
+    height: 100%;
+}
+body {
+    display: flex;
+    overflow: hidden;
+}
+
+.Game-Block {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+/* Frame for Click */
+.Container-For-Click {
+    cursor: pointer;
+    height: 100%;
+    width: 45%;
+    background-color: rgb(44, 44, 44);
+    transition: background-color 50ms linear;
+}
+.Container-For-Click:active {
+    background-color: rgb(100, 100, 100);
+}
+.Count-Coin {
+    text-align: center;
+    padding-top: 15%;
+    font-size: 36pt;
+    font-family: monospace;
+    color: white;
+}
+.Count-Auto-Coin {
+    padding-top: 2%;
+    text-align: center;
+    font-size: 20pt;
+    font-family: monospace;
+    color: #dddddd;
+}
+
+/* Frame Shop */
+.Shop {
+    border-left: 6px solid rgb(255, 255, 255);
+    height: 100%;
+    width: 55%;
+    background-color: rgb(47, 47, 47);
+    display: flex;
+    flex-direction: column;
+}
+/* Header Shop */
+.Container-Header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 12%;
+    width: 100%;
+    padding: 0 5%;
+    background-color: rgb(47, 47, 47);
+    border-bottom: 6px solid rgb(255, 255, 255);
+}
+.Header-Text {
+    color: white;
+    font-size: 36pt;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.Settings {
+    cursor: pointer;
+    height: 50px;
+    width: 110px;
+    border: 3px solid rgb(159, 159, 159);
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14pt;
+    font-weight: bold;
+    background-color: rgb(73, 73, 73);
+    color: white;
+    transition: background-color 0.2s ease-in, transform 0.2s ease-in-out, box-shadow 35ms ease-in-out;
+}
+.Settings:hover {
+    transform: translateY(-3px);
+    box-shadow: 2px 5px 7px rgb(0, 0, 0);
+}
+.Settings:active {
+    transform: translateY(-1px) scale(0.98);
+    background-color: rgb(35, 35, 35);
+    box-shadow: none;
+}
+
+/* Upgrades */
+.Upgrades-Place {
+    overflow-y: auto;
+    height: 88%;
+    width: 100%;
+    padding-bottom: 20px;
+}
+.Upgrades {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+/* Settings card upgrade */
+.Upgrade {
+    display: flex;
+    align-items: center;
+    height: 90px;
+    width: 100%;
+    background-color: rgb(65, 65, 65);
+    border: 4px solid rgb(149, 149, 149);
+    border-radius: 15px;
+    padding: 10px;
+}
+.Image {
+    height: 60px;
+    width: 60px;
+    flex-shrink: 0;
+    border: 3px solid black;
+    border-radius: 10px;
+    background-color: rgb(40, 40, 40);
+    object-fit: cover;
+    color: whitesmoke;
+}
+.Title-Block {
+    flex-grow: 1;
+    padding-left: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+.Title {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16pt;
+    font-weight: bold;
+}
+.description {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 11pt;
+    color: whitesmoke;
+}
+.Price-Container {
+    text-align: right;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+.Price {
+    font-family: monospace;
+    font-size: 16pt;
+    font-weight: bold;
+}
+.Counter-Upgrade {
+    font-family: monospace;
+    font-size: 12pt;
+    color: whitesmoke;
+}
+.Buy-Button {
+    cursor: pointer;
+    height: 55px;
+    width: 80px;
+    flex-shrink: 0;
+    border: 3px solid black;
+    border-radius: 12px;
+    background-color: rgb(60, 60, 60);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14pt;
+    font-weight: bold;
+    transition: background-color 0.1s ease, transform 0.1s ease;
+    color: white;
+}
+.Buy-Button:hover {
+    background-color: rgb(77, 77, 77);
+    transform: scale(1.03);
+}
+.Buy-Button:active {
+    transform: scale(0.97);
+    background-color: rgb(90, 90, 90);
+}
+
+/* Settings frame */
+.Settings-Block {
+    display: flex;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    height: 80%;
+    width: 45%;
+    background-color: rgb(235, 235, 235);
+    border: 4px solid rgb(218, 218, 218);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    flex-direction: column;
+}
+
+.Settings-Block[hidden] {
+    display: none;
+}
+
+.Settings-Block {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 45%;
+    height: 80%;
+    background: rgb(51, 51, 51);
+    border: 4px solid rgb(222, 222, 222);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.Header-Settings {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 15%;
+    position: relative;
+    border-bottom: 3px solid rgb(222, 222, 222);
+}
+.Header-Settings-Text {
+    color: whitesmoke;
+    font: bold 28pt 'Segoe UI', sans-serif;
+}
+
+.Close-Button {
+    cursor: pointer;
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    width: 45px;
+    height: 45px;
+    background: rgb(255, 85, 85);
+    border: 3px solid rgb(53, 0, 0);
+    border-radius: 50%;
+    font: bold 24pt sans-serif;
+    color: white;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.1s;
+}
+.Close-Button:hover { transform: scale(1.1); background: rgb(218, 0, 0); }
+.Close-Button:active { transform: scale(0.95); }
+
+/* Container Pole */
+.Container-Settings {
+    height: 85%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    overflow-y: auto;
+}
+
+/* Frame settings */
+.Pole {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 70px;
+    background: rgb(63, 63, 63);
+    border: 3px solid rgb(197, 197, 197);
+    border-radius: 12px;
+    padding: 0 20px;
+}
+.Title-Settings {
+    color: white;
+    font: bold 16pt 'Segoe UI', sans-serif;
+}
+
+/* Block status and Button in frame */
+.Container-Status {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.Watch-Status {
+    color: whitesmoke;
+    font: 14pt monospace;
+}
+.Status-Text {
+    color: white;
+    font-weight: bold;
+    text-decoration: underline;
+}
+.Changing-Status {
+    cursor: pointer;
+    height: 40px;
+    padding: 0 15px;
+    border: 3px solid rgb(222, 222, 222);
+    border-radius: 10px;
+    font: bold 11pt 'Segoe UI', sans-serif;
+    background: rgb(70, 70, 70);
+    transition: transform 0.07s;
+    color: white;
+}
+.Changing-Status:hover { transform: scale(1.05); background: rgb(17, 17, 17); }
+.Changing-Status:active { transform: scale(0.98); }
